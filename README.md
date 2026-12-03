@@ -31,6 +31,7 @@ Happy Coding!!
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0200-number-of-islands](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0220-contains-duplicate-iii](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0220-contains-duplicate-iii) |
 | [0414-third-maximum-number](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
@@ -190,6 +191,7 @@ Happy Coding!!
 | [0112-path-sum](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [0200-number-of-islands](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 ## Binary Tree
@@ -232,6 +234,7 @@ Happy Coding!!
 | [0102-binary-tree-level-order-traversal](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0200-number-of-islands) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -266,4 +269,12 @@ Happy Coding!!
 |  |
 | ------- |
 | [0220-contains-duplicate-iii](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0220-contains-duplicate-iii) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0200-number-of-islands) |
+## Matrix
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
