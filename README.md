@@ -66,6 +66,7 @@ Happy Coding!!
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0002-add-two-numbers) |
+| [0070-climbing-stairs](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0382-linked-list-random-node](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0382-linked-list-random-node) |
 | [0509-fibonacci-number](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
@@ -139,6 +140,7 @@ Happy Coding!!
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0509-fibonacci-number](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0509-fibonacci-number) |
@@ -287,5 +289,6 @@ Happy Coding!!
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
