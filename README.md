@@ -53,11 +53,13 @@ Happy Coding!!
 | [0561-array-partition](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [1051-height-checker](https://github.com/Ayushii1612/leetcode-solutions/tree/master/1051-height-checker) |
+| [2285-maximum-total-importance-of-roads](https://github.com/Ayushii1612/leetcode-solutions/tree/master/2285-maximum-total-importance-of-roads) |
 ## Greedy
 |  |
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0561-array-partition](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0561-array-partition) |
+| [2285-maximum-total-importance-of-roads](https://github.com/Ayushii1612/leetcode-solutions/tree/master/2285-maximum-total-importance-of-roads) |
 ## Counting Sort
 |  |
 | ------- |
@@ -299,4 +301,9 @@ Happy Coding!!
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Ayushii1612/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
+| [2285-maximum-total-importance-of-roads](https://github.com/Ayushii1612/leetcode-solutions/tree/master/2285-maximum-total-importance-of-roads) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2285-maximum-total-importance-of-roads](https://github.com/Ayushii1612/leetcode-solutions/tree/master/2285-maximum-total-importance-of-roads) |
 <!---LeetCode Topics End-->
