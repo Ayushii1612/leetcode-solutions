@@ -82,6 +82,7 @@ Happy Coding!!
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0058-length-of-last-word) |
+| [0127-word-ladder](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0127-word-ladder) |
 | [0344-reverse-string](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0520-detect-capital](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0520-detect-capital) |
 | [0551-student-attendance-record-i](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0551-student-attendance-record-i) |
@@ -167,6 +168,7 @@ Happy Coding!!
 ## Hash Table
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0127-word-ladder) |
 | [0141-linked-list-cycle](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0160-intersection-of-two-linked-lists) |
@@ -247,6 +249,7 @@ Happy Coding!!
 | [0102-binary-tree-level-order-traversal](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0112-path-sum) |
+| [0127-word-ladder](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0127-word-ladder) |
 | [0200-number-of-islands](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0733-flood-fill) |
 ## Binary Search Tree
@@ -306,4 +309,8 @@ Happy Coding!!
 |  |
 | ------- |
 | [2285-maximum-total-importance-of-roads](https://github.com/Ayushii1612/leetcode-solutions/tree/master/2285-maximum-total-importance-of-roads) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
