@@ -43,6 +43,7 @@ Happy Coding!!
 | [0733-flood-fill](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0733-flood-fill) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [1051-height-checker](https://github.com/Ayushii1612/leetcode-solutions/tree/master/1051-height-checker) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Ayushii1612/leetcode-solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1816-truncate-sentence](https://github.com/Ayushii1612/leetcode-solutions/tree/master/1816-truncate-sentence) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Ayushii1612/leetcode-solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Ayushii1612/leetcode-solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -153,6 +154,7 @@ Happy Coding!!
 | [0152-maximum-product-subarray](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Ayushii1612/leetcode-solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 ## Recursion
 |  |
 | ------- |
