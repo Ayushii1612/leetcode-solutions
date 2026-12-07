@@ -31,6 +31,7 @@ Happy Coding!!
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0152-maximum-product-subarray](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0200-number-of-islands](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0220-contains-duplicate-iii](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0220-contains-duplicate-iii) |
 | [0414-third-maximum-number](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0414-third-maximum-number) |
@@ -148,6 +149,7 @@ Happy Coding!!
 | [0070-climbing-stairs](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0152-maximum-product-subarray](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
