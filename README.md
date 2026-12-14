@@ -32,6 +32,7 @@ Happy Coding!!
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
+| [0189-rotate-array](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0220-contains-duplicate-iii](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0220-contains-duplicate-iii) |
 | [0414-third-maximum-number](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0414-third-maximum-number) |
@@ -73,6 +74,7 @@ Happy Coding!!
 | ------- |
 | [0002-add-two-numbers](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0070-climbing-stairs](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0382-linked-list-random-node](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0382-linked-list-random-node) |
 | [0509-fibonacci-number](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
@@ -109,6 +111,7 @@ Happy Coding!!
 | [0141-linked-list-cycle](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0160-intersection-of-two-linked-lists) |
+| [0189-rotate-array](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
