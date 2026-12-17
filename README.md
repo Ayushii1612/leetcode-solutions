@@ -42,6 +42,7 @@ Happy Coding!!
 | [0628-maximum-product-of-three-numbers](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0733-flood-fill) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
@@ -139,6 +140,7 @@ Happy Coding!!
 | [0382-linked-list-random-node](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0382-linked-list-random-node) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0705-design-hashset](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Ayushii1612/leetcode-solutions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -189,6 +191,7 @@ Happy Coding!!
 | [0160-intersection-of-two-linked-lists](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0217-contains-duplicate](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0705-design-hashset](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0706-design-hashmap) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -247,6 +250,7 @@ Happy Coding!!
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0707-design-linked-list) |
 ## Doubly-Linked List
 |  |
@@ -350,4 +354,5 @@ Happy Coding!!
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
