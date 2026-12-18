@@ -31,6 +31,7 @@ Happy Coding!!
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0136-single-number](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0189-rotate-array](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0200-number-of-islands) |
@@ -355,4 +356,8 @@ Happy Coding!!
 | ------- |
 | [0705-design-hashset](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0706-design-hashmap) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
