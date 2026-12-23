@@ -46,6 +46,7 @@ Happy Coding!!
 | [0706-design-hashmap](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0733-flood-fill) |
+| [0746-min-cost-climbing-stairs](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [1051-height-checker](https://github.com/Ayushii1612/leetcode-solutions/tree/master/1051-height-checker) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Ayushii1612/leetcode-solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
@@ -166,6 +167,7 @@ Happy Coding!!
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Ayushii1612/leetcode-solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 ## Recursion
