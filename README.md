@@ -40,6 +40,7 @@ Happy Coding!!
 | [0414-third-maximum-number](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [0416-partition-equal-subset-sum](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0485-max-consecutive-ones](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
+| [0494-target-sum](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0494-target-sum) |
 | [0561-array-partition](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0704-binary-search) |
@@ -168,6 +169,7 @@ Happy Coding!!
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0416-partition-equal-subset-sum](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
@@ -352,6 +354,7 @@ Happy Coding!!
 |  |
 | ------- |
 | [0126-word-ladder-ii](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0126-word-ladder-ii) |
+| [0494-target-sum](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0494-target-sum) |
 ## Queue
 |  |
 | ------- |
@@ -373,8 +376,10 @@ Happy Coding!!
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
