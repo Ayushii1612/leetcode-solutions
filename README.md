@@ -50,6 +50,7 @@ Happy Coding!!
 | [0733-flood-fill](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0733-flood-fill) |
 | [0746-min-cost-climbing-stairs](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
+| [0994-rotting-oranges](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0994-rotting-oranges) |
 | [1051-height-checker](https://github.com/Ayushii1612/leetcode-solutions/tree/master/1051-height-checker) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Ayushii1612/leetcode-solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1816-truncate-sentence](https://github.com/Ayushii1612/leetcode-solutions/tree/master/1816-truncate-sentence) |
@@ -287,6 +288,7 @@ Happy Coding!!
 | [0127-word-ladder](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0127-word-ladder) |
 | [0200-number-of-islands](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0994-rotting-oranges) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -331,6 +333,7 @@ Happy Coding!!
 | ------- |
 | [0200-number-of-islands](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/Ayushii1612/leetcode-solutions/tree/master/0994-rotting-oranges) |
 ## Memoization
 |  |
 | ------- |
